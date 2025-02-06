@@ -3,7 +3,7 @@ Detailed instructions about the inner workings of fminsearch ES6 module can be f
 ## Dynamically Loading fminsearch ES6
 
 ```javascript
-mod = await import(`http://episphere.github.io/fminsearch/fminsearch.mjs`)
+mod = await import(`https://episphere.github.io/fminsearch/fminsearch.mjs`)
 ```
 You'll see that mod includes the three exports, fminsearch, logistic and plotly.
 ```javascript
@@ -15,14 +15,18 @@ export{
 ```
 So you'll find them in the ```mod``` variable: fminsearch is the non-linear regression core, logistic is a logistic regression function, as an example of how to load models from different loccations, and ```plotly``` is the popular graphics library that will be used to produce different types of visualizations. If you just want to load the fminsearch core, you can also do
 ```javascript
-fminsearch = (await import(`http://episphere.github.io/fminsearch/fminsearch.mjs`)).fminsearch
+fminsearch = (await import(`https://episphere.github.io/fminsearch/fminsearch.mjs`)).fminsearch
 ```
 by the same logic, if you only want the logistic model you could do 
 ```javascript
-logistic = (await import(`http://episphere.github.io/fminsearch/fminsearch.mjs`)).logistic
+logistic = (await import(`https://episphere.github.io/fminsearch/fminsearch.mjs`)).logistic
 ```
 However, using your core ```fminsearch.mjs``` to store models looks messy, so better do that as a separate function module. You'll find a [```fun.mjs``` file](https://github.com/episphere/fminsearch/blob/main/fun.mjs) where a catalog of models can be kept. For example,
 ```javascript
-logistic = (await import(`http://episphere.github.io/fminsearch/fun.mjs`)).logistic
+logistic = (await import(`https://episphere.github.io/fminsearch/fun.mjs`)).logistic
 ```
 You can, of course maintain your own catalog in your github repository.
+
+## Running fminsearch
+
+We'll use the same example you find as notes in the fminsearch.mjs code
