@@ -21,3 +21,8 @@ by the same logic, if you only want the logistic model you could do
 ```javascript
 logistic = (await import(`http://episphere.github.io/fminsearch/fminsearch.mjs`)).logistic
 ```
+However, using your core ```fminsearch.mjs``` to store models looks messy, so better do that as a separate function module. You'll find a [```fun.mjs``` file](https://github.com/episphere/fminsearch/blob/main/fun.mjs) where a catalog of models can be kept. For example,
+```javascript
+logistic = (await import(`http://episphere.github.io/fminsearch/fun.mjs`)).logistic
+```
+You can, of course maintain your own catalog in your github repository.
