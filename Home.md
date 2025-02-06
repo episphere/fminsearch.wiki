@@ -17,3 +17,7 @@ So you'll find them in the ```mod``` variable: fminsearch is the non-linear regr
 ```javascript
 fminsearch = (await import(`http://episphere.github.io/fminsearch/fminsearch.mjs`)).fminsearch
 ```
+by the same logic, if you only want the logistic model you could do 
+```javascript
+logistic = (await import(`http://episphere.github.io/fminsearch/fminsearch.mjs`)).logistic
+```
