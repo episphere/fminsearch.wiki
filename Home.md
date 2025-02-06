@@ -13,3 +13,4 @@ export{
 	plotly
 }
 ```
+So you'll find them in the ```mod``` variable: fminsearch is the non-linear regression core, logistic is a logistic regression function, as an example of how to load models from different loccations, and ```plotly``` is the graphics library that will be used to produce different types of visulaizations (under development).
