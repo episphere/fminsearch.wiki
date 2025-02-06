@@ -6,3 +6,10 @@ Detailed instructions about the inner workings of fminsearch ES6 module can be f
 mod = await import(`http://episphere.github.io/fminsearch/fminsearch.mjs`)
 ```
 You'll see that mod includes the [three exports](https://github.com/episphere/fminsearch/blob/main/fminsearch.mjs#L62), fminsearch, logistic and plotly.
+```javascript
+export{
+	fminsearch,
+	logistic,
+	plotly
+}
+```
