@@ -44,7 +44,7 @@ fun = (await import(`https://episphere.github.io/fminsearch/fun.mjs`)).rational
 The 4th line can then be used to fit the parameters of the model by minimizing a objective cost function. The parameter values will be the output of the fminsearch iterated regression procedure:
 ```javascript
 Parms=fminsearch(fun,[100,30,10,5000],x,y)
-```
+```... that is, when you run fminsearch, the initial parameter values, ```[100,30,10,5000]``` are regressed to ```[279.036,277.135,29.968,3272.459]``` in order to minimize ```Opt.ObjFun```.
 ## Parameterizing the regression
 A number of configuration options are set by default, for example, the choice of sum of squared deviations as the cost function. These optional parameters settings are defined in the Opt object. Case in point, note this line in the code
 ```javascript
