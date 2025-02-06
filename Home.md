@@ -45,3 +45,9 @@ The 4th line can then be used to fit the parameters of the model by minimizing a
 ```javascript
 Parms=fminsearch(fun,[100,30,10,5000],x,y)
 ```
+## Parameterizing the regression
+A number of configuration options are set by default, for example, the choice of sum of squared deviations as the cost function. These optional parameters settings are defined in the Opt object. Case in point, note this line in the code
+```javascript
+if(!Opt.objFun){Opt.objFun=function(y,yp){return y.map(function(yi,i){return Math.pow((yi-yp[i]),2)}).reduce(function(a,b){return a+b})}} // SSD default objective function being minimized
+```
+Have a look at the block of code where you find that line for examples of other optional parameters, such as the default number of iterations or the initial parameter values.
