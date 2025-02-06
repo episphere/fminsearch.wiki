@@ -39,5 +39,9 @@ Parms=fminsearch(fun,[100,30,10,5000],x,y)
 ```
 Going line by line, the first two lines provide the x and y arrays for a model of the type ```y=fun(x)```. That function, ```fun``` is defined in the third line directly but it could be picked from a function catalog, for example,
 ```javascript
-fun = (await import(`https://episphere.github.io/fminsearch/fun.mjs`)).rationale
+fun = (await import(`https://episphere.github.io/fminsearch/fun.mjs`)).rational
+```
+The 4th line can then be used to fit the parameters of the model by minimizing a objective cost function. The parameter values will be the output of the fminsearch iterated regression procedure:
+```javascript
+Parms=fminsearch(fun,[100,30,10,5000],x,y)
 ```
