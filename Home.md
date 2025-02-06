@@ -1,1 +1,1 @@
-Detailed instructions about the inner workings of fminsearch ES6 module can be found as notes in the code itself.
+Detailed instructions about the inner workings of fminsearch ES6 module can be found as [notes in the code itself](https://github.com/episphere/fminsearch/blob/main/fminsearch.mjs). Here we'll go through the steps of loading and using the module.
