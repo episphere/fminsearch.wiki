@@ -37,3 +37,7 @@ y = [749,1525,1947,2201,2380,2537,2671,2758,2803,2943,3007,2979,2992];
 fun = function(x,P){return x.map(function(xi){return (P[0]+1/(1/(P[1]*(xi-P[2]))+1/P[3]))})};
 Parms=fminsearch(fun,[100,30,10,5000],x,y)
 ```
+Going line by line, the first two lines provide the x and y arrays for a model of the type ```y=fun(x)```. That function, ```fun``` is defined in the third line directly but it could be picked from a function catalog, for example,
+```javascript
+fun = (await import(`https://episphere.github.io/fminsearch/fun.mjs`)).rationale
+```
