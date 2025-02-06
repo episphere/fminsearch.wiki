@@ -29,4 +29,4 @@ You can, of course maintain your own catalog in your github repository.
 
 ## Running fminsearch
 
-We'll use the same example you find as notes in the fminsearch.mjs code
+We'll use the same example you find as notes in the [fminsearch.mjs code](https://github.com/episphere/fminsearch/blob/main/fminsearch.mjs).
