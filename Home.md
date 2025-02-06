@@ -50,7 +50,7 @@ A number of configuration options are set by default, for example, the choice of
 ```javascript
 if(!Opt.objFun){Opt.objFun=function(y,yp){return y.map(function(yi,i){return Math.pow((yi-yp[i]),2)}).reduce(function(a,b){return a+b})}} // SSD default objective function being minimized
 ```
-Have a look at the block of code where you find that line for examples of other optional parameters, such as the default number of iterations or the initial parameter values.
+Have a look at the block of code where you find that line for examples of other optional parameters, such as the default number of iterations or the initial parameter values, or indeed your own objective cost function, ```Opt.objFun```.
 
 ## Feedback
 As you go through these notes, please feel welcome to ask questions, suggest new material or provide any other type of feedback at [Issues](https://github.com/episphere/fminsearch/issues).
