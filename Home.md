@@ -13,7 +13,7 @@ export{
 	plotly
 }
 ```
-You'll find these three in the ```mod``` variable: ```fminsearch``` is the non-linear regression core, ```logistic``` is a logistic regression function, as an example of how to load models from different loccations, and ```plotly``` is the popular graphics library that will be used to produce different types of visualizations. If you just want to load the fminsearch core, you can also do
+Correspondingly you'll find these three components in the ```mod``` variable: ```fminsearch``` is the non-linear regression core, ```logistic``` is a logistic regression function, as an example of how to load models from different loccations, and ```plotly``` is the popular graphics library that will be used to produce different types of visualizations. If you just want to load the fminsearch core, you can also do
 ```javascript
 fminsearch = (await import(`https://episphere.github.io/fminsearch/fminsearch.mjs`)).fminsearch
 ```
