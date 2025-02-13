@@ -25,6 +25,11 @@ However, using your core ```fminsearch.mjs``` to store models looks messy, so be
 ```javascript
 logistic = (await import(`https://episphere.github.io/fminsearch/fun.mjs`)).logistic
 ```
+```javascript
+rational = (await import(`https://episphere.github.io/fminsearch/fun.mjs`)).rational
+```
+etc
+
 You can, of course maintain your own catalog in your github repository.
 
 ## Running fminsearch
